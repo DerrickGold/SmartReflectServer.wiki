@@ -1,4 +1,4 @@
-#The WIKI
+#The Wiki
 Welcome to the Smart Reflect Server wiki!
 
 ##Installation
