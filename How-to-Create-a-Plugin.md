@@ -14,7 +14,7 @@ The folder structure for a plugin is as follows:
 `<webdirectory>` and `<pluginsdirectory>` are defined as command line options for the Plugin Daemon. `<pluginname>` is the public name of your plugin. 
 
 ##Plugin Configuration Creation
-Plugin Configuration files are created with various options found [here] (../Plugin-Configuration)
+Plugin Configuration files are created with various options found [here] (./Plugin-Configuration)
 
 ###Configuring a Plugin for One Shot Runtime
 This type of script will only execute once if it is enabled or loaded on start up.
