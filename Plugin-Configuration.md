@@ -16,7 +16,7 @@ script-path | Path to an executable file which updates the Plugin's display | YE
 script-timer | Adds a Plugin to the master scheduler. Ignored if `script-background` is defined. | YES | Expects an integer value representing seconds. Negative sign indicates One Shot Script execution. Plugin waits X number of seconds before execution. | `script-path` and without `script-background` defined
 script-process | Pre-processing script outputs. | YES | `clear` or `append`. `clear` will clear the Plugin client's div before adding script output. `append` will add new script output to the current script output. Only valid for One Shot or Periodic Scripts | `script-timer` and `script-path` defined
 script-background | Sets a script to run as a Persistent Script in the background | YES | `true` or `false`. Persistent Scripts ignore all other script options except `script-path` | `script-path`
-start-on-load | Indicates if a script should start when the Magic Mirror application is started | YES | `true` or `false` | Nothing
+start-on-load | Indicates if a script should start when the Smart Reflect Server application is started | YES | `true` or `false` | Nothing
 webgui-path | A path to an html file a plugin may refer to for its own web gui accessible by the plugin daemon gui | YES | Path to an html file. | Nothing
 
 NOTE: Any option not listed above will be ignored
