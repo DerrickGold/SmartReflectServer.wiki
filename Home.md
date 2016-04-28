@@ -1,5 +1,5 @@
 #The WIKI
-Welcome to the Magic Mirror wiki!
+Welcome to the Smart Reflect Server wiki!
 
 ##Installation
 [Building The Software] (./Building-From-Source)
@@ -11,7 +11,7 @@ Welcome to the Magic Mirror wiki!
 
 
 ##Developers
-[Magic Mirror Terminology] (./Magic-Mirror-Terminology)
+[Smart Reflect Server Terminology] (./Magic-Mirror-Terminology)
 
 [How to Create a Plugin] (./How-to-Create-a-Plugin-for-the-Magic-Mirror)
 
