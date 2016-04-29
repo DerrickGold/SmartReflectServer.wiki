@@ -7,6 +7,8 @@ Welcome to the Smart Reflect Server wiki!
 ##General
 [Running The Server] (./Running-The-Server)
 
+[Opening the Mirror Display] (./Running-the-Mirror-Display)
+
 [The Web GUI] (./The-Web-GUI)
 
 
