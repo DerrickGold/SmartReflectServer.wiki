@@ -11,9 +11,9 @@ Welcome to the Smart Reflect Server wiki!
 
 
 ##Developers
-[Smart Reflect Server Terminology] (./Magic-Mirror-Terminology)
+[Smart Reflect Server Terminology] (./Smart-Reflect-Server-Terminology)
 
-[How to Create a Plugin] (./How-to-Create-a-Plugin-for-the-Magic-Mirror)
+[How to Create a Plugin] (./How-to-Create-a-Plugin)
 
 [Plugin API] (./Plugin-API)
 
