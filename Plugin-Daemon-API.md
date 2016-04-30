@@ -60,14 +60,6 @@ The Plugin Daemon has an API for direct plugin management. This API can be utili
          */
 
         /*
-         * getopt <plugin> <option>
-         * Get the value of an option found in a plugin's
-         * 'plugin.conf' file. Some options may return multiple
-         * values (js-path and css-path), which will be separated
-         * with a newline character.
-         */
-
-        /*
          * setcss <plugin> <cssAttr=value;attr=value....>
          * Set a CSS value for a plugin's frontend
          * display.
@@ -104,14 +96,14 @@ The Plugin Daemon has an API for direct plugin management. This API can be utili
          */
 
         /*
-         * getcfg <plugin> <config_file_setting>
+         * getopt <plugin> <config_file_setting>
          * Returns a value in a plugins config file based
          * on the queried setting.
          */
 
 
         /*
-         * setcfg <plugin> <config_file_setting>=<new_value>
+         * setopt <plugin> <config_file_setting>=<new_value>
          * Write a new entry or overwrite an existing entry in a plugin's
          * config file.
          */
