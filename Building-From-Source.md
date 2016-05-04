@@ -14,3 +14,4 @@ In the SmartReflectServer project folder, run the following commands:
     cmake ..
     make
 
+Both DaemonCom (Command Line Interface for the Server API) and the SmartReflectServer PluginDaemon will be built.
