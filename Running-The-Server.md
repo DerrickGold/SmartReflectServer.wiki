@@ -1,10 +1,10 @@
 #Running the Server
 
-magic-mirror: [-D] -d WEBFOLDER PLUGINFOLDER
-Launch the magic-mirror server.
+smartreflect: [-D] -d WEBFOLDER PLUGINFOLDER
+Launch the Smart Reflect server.
 
     Arguments
-        -D: runs the magic mirror application as a background process
+        -D: runs the server application as a background process
         -d: defines the web folder where the plugins are located *
         -p: port number to use
 *Note:
