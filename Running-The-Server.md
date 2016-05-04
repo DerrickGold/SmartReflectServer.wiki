@@ -1,6 +1,6 @@
 #Running the Server
 
-smartreflect: [-D] -d WEBFOLDER PLUGINFOLDER
+smartreflect: [-D] -d <WEBFOLDER> <PLUGINFOLDER>
 Launch the Smart Reflect server.
 
     Arguments
