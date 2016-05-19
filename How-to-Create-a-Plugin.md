@@ -1,5 +1,8 @@
 A plugin can have different configurations. These configurations determine which type of script the plugin is. The different types are One Shot, Periodic, and Persistent Scripts. 
 
+###Sample Projects
+* [XKCD Comic Plugin] (./Basic-Web-Plugin-Example)
+
 ##Plugin Directory Skeleton
 The folder structure for a plugin is as follows:
 `<webdirectory>/`->`<pluginsdirectory>/`->`<pluginname>/`
