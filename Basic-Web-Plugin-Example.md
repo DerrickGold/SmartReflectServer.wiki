@@ -17,6 +17,8 @@ Here is the layout for the sample plugin directory which should reside in the Sm
         xkcdcomic.css
         xkcdcomic.js
 
+[The sample project code can be pulled from this repository.](https://github.com/DerrickGold/XKCDComic)
+
 ##xkcdcomic.html
 Each plugin that is loaded into the mirror display has their own `<div>` container with the id set to the name of the plugin. When this sample plugin is loaded, the `<div>` container will have the id="XKCDComic", since that is the name of the plugin directory that correlates to the system name of the plugin.
 
