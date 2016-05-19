@@ -6,6 +6,8 @@ A basic web plugin consists typically of HTML, CSS, and or JavaScript code, and 
 ##Sample Plugin Description
 The sample plugin provided on this page will display a random comic strip from xkcd that will update every 5 minutes.
 
+![Sample Plugin ScreenShot](https://raw.githubusercontent.com/DerrickGold/SmartReflectServer/master/ScreenShots/wiki/webpluginsample.png)
+
 ##Directory Structure
 Here is the layout for the sample plugin directory which should reside in the Smart Reflect Server plugin directory.
     
