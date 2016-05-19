@@ -18,9 +18,9 @@ Here is the layout for the sample plugin directory which should reside in the Sm
         xkcdcomic.js
 
 ##xkcdcomic.html
-Each plugin that is loaded into the mirror display has their own <div> container with the id set to the name of the plugin. When this sample plugin is loaded, the <div> container will have the id="XKCDComic", since that is the name of the plugin directory that correlates to the system name of the plugin.
+Each plugin that is loaded into the mirror display has their own `<div>` container with the id set to the name of the plugin. When this sample plugin is loaded, the `<div>` container will have the id="XKCDComic", since that is the name of the plugin directory that correlates to the system name of the plugin.
 
-HTML files for plugins are treated as partials, they will be injected into the <div> container that is created for the plugin it is associated with.
+HTML files for plugins are treated as partials, they will be injected into the `<div>` container that is created for the plugin it is associated with.
 
 Here is the output of xkcdcomic.html
 
