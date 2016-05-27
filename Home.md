@@ -4,6 +4,8 @@ Welcome to the Smart Reflect Server wiki!
 ##Installation
 [Building The Software] (./Building-From-Source)
 
+[Installing Plugins] (./Installing-Plugins)
+
 ##General
 [Running The Server] (./Running-The-Server)
 
