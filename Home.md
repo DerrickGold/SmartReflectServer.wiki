@@ -4,6 +4,8 @@ Welcome to the Smart Reflect Server wiki!
 ##Installation
 [Building The Software] (./Building-From-Source)
 
+[Running As A Docker Container] (./Running-with-Docker)
+
 [Installing Plugins] (./Installing-Plugins)
 
 ##General
