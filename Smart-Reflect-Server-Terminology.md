@@ -12,11 +12,20 @@ as well as modifying the body HTML content. This is the link between the daemon 
 **Script Types**:  Defines the running behavior of a Plugin's script. There are 3 types of scripts: **'One Shot'**, **'Periodic'**, and **'Persistent'**. 
 
 ### Script Types
-**One Shot**: Defines a script that when executed once, is no longer executed again until a plugin is disabled/enabled, or if a plugin is reloaded while it is enabled.
+* **One Shot**: Defines a script that when executed once, is no longer executed again until a plugin is disabled/enabled, or if a plugin is reloaded while it is enabled.
 
-**Periodic**: Defines a script, that runs without states (i.e. relies on no run time context) that is scheduled to execute every X seconds (via plugin.conf file), and must exit before being executed again.
+* **Periodic**: Defines a script, that runs without states (i.e. relies on no run time context) that is scheduled to execute every X seconds (via plugin.conf file), and must exit before being executed again.
 
-**Persistent**: Defines a script running autonomously in a child processes. This script is given the details needed to connect to the appropriate plugin client, and is responsible for receiving and sending its own data. Scripts of these types are responsible for terminating themselves if the daemon shuts down. A signal will be sent to these processes to cleanly shutdown on their own.
+**OneShot/Periodic Script Exectution**
+
+![OneShot and Periodic Script Execution] (https://raw.githubusercontent.com/DerrickGold/SmartReflectServer/master/ScreenShots/wiki/OneShotPeriodic.png)
+
+
+* **Persistent**: Defines a script running autonomously in a child processes. This script is given the details needed to connect to the appropriate plugin client, and is responsible for receiving and sending its own data. Scripts of these types are responsible for terminating themselves if the daemon shuts down. A signal will be sent to these processes to cleanly shutdown on their own.
+
+**Persistent Script Execution**
+
+![Persistent Script Execution] (https://raw.githubusercontent.com/DerrickGold/SmartReflectServer/master/ScreenShots/wiki/Persistent.png)
 
 ## API
 **Plugin Client API**: Refers to the format and types of commands that can be sent to a Plugin Client. This is the API that a persistent type script would utilize, and is the API that the daemon uses via plugins.
